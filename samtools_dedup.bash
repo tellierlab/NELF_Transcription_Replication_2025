@@ -10,13 +10,8 @@
 
 #module load
 module load samtools
-#source /home/m/mt477/miniconda3/bin/activate cutadaptenv
 
-#Directory
-#Input_Directory=/scratch/nelf_tm/mt477/Agnese_DRIPseq/
-#Output_Directory=/scratch/nelf_tm/mt477/Agnese_DRIPseq/
-
-#Removing adapters from fastq.gz files
+#Removing PCR duplicates from bam files
 for i in $(ls *.f3.bam)
 
 do

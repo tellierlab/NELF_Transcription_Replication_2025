@@ -12,10 +12,7 @@
 #module load
 module load star/2.7.10b
 
-#Directory
-Input_Directory=/scratch/nelf_tm/mt477/Genomes/Human
-
-#Generating STAR index for mapping
+#Removing reads mapping to rDNA.
 
 mkdir ./mapped_rDNA-hs
 
@@ -44,14 +41,7 @@ rm -f -r $outdir/_STAR*
 
 done
 
-#echo "Unloading genome from memory...";
-# REMOVE genome from shared memory
-#STAR    \
-#--genomeDir  /scratch/nelf_tm/mt477/Genomes/Human/hg38_Indexes  \
-#--genomeLoad Remove \
-#--outSAMtype None
 # remove temporary files that STAR 'forgets' to remove on the cluster
 rm -f -r ./_STAR*
 echo ".......... done";
 echo ""
-

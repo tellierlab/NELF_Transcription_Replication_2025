@@ -11,13 +11,8 @@
 #module load
 module load samtools
 module load bedtools2
-#source /home/m/mt477/miniconda3/bin/activate cutadaptenv
 
-#Directory
-#Input_Directory=/scratch/nelf_tm/mt477/Agnese_DRIPseq/
-#Output_Directory=/scratch/nelf_tm/mt477/Agnese_DRIPseq/
-
-#Removing adapters from fastq.gz files
+#Removing reads mapping to ENCODE blacklisted regions
 for i in $(ls *.dedup.bam)
 
 do

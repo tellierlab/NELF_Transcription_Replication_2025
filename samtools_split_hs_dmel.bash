@@ -10,13 +10,8 @@
 
 #module load
 module load samtools
-#source /home/m/mt477/miniconda3/bin/activate cutadaptenv
 
-#Directory
-#Input_Directory=/scratch/nelf_tm/mt477/Agnese_DRIPseq/
-#Output_Directory=/scratch/nelf_tm/mt477/Agnese_DRIPseq/
-
-#Removing adapters from fastq.gz files
+#Splitting bam files fetween Homo sapiens and Drosophila melanogaster reads
 for i in $(ls *.f3.bam)
 
 do
@@ -26,4 +21,3 @@ samtools view -b -@ 4 $name.f3.bam 3R 3L 2R X 2L 4 Y > $name.dmel.f3.bam
 samtools index $name.hs.f3.bam
 samtools index $name.dmel.f3.bam
 done
-

@@ -10,13 +10,8 @@
 
 #module load
 module load samtools
-#source /home/m/mt477/miniconda3/bin/activate cutadaptenv
 
-#Directory
-#Input_Directory=/scratch/nelf_tm/mt477/Agnese_DRIPseq/
-#Output_Directory=/scratch/nelf_tm/mt477/Agnese_DRIPseq/
-
-#Removing adapters from fastq.gz files
+#Removing unproperly mapped and paired end reads from bam files
 for i in $(ls *.bam)
 
 do
@@ -24,4 +19,3 @@ name=${i%.bam}
 samtools view -b -@ 4 -f 3 -o $name.f3.bam $name.bam
 samtools index $name.f3.bam
 done
-

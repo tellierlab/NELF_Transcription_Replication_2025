@@ -11,11 +11,7 @@
 #module load
 source /home/m/mt477/miniconda3/bin/activate cutadaptenv
 
-#Directory
-Input_Directory=/scratch/nelf_tm/mt477/Agnese_DRIPseq/
-Output_Directory=/scratch/nelf_tm/mt477/Agnese_DRIPseq/
-
-#Removing adapters from fastq.gz files
+#Removing Illumia TruSeq adapters from fastq.gz files
 for file in ./*_1.fastq.gz
 
 do
